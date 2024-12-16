@@ -14,7 +14,7 @@ Comme je demande au serveur l'url de base sans chemin il se pourrait que ce soit
 ![image](https://github.com/user-attachments/assets/d81d35d4-fc56-4f73-a493-69e710413b99)
 ![image](https://github.com/user-attachments/assets/c9db03f3-a3e2-4152-9bf8-ff053f13fb3a)
 
-On peut voir avec links qu'une page apparait, sur wireshark on voit le code de retour 200 qui prouve que cette fois le serveur a bien pu identifier la ressource
+On peut voir avec links qu'une page apparait, sur wireshark on voit le code de retour 200 qui prouve que cette fois le serveur a bien pu identifier la ressource, il y a donc un problème lorsque l'on ne spécifie pas la ressource explicitement
 
 # Description du problème
 
