@@ -3,9 +3,11 @@ Après avoir run le fichier de réparation de config `repair-config.sh` pour que
 
 ![image](https://github.com/user-attachments/assets/5ead687a-460a-4c85-b621-b8e4e3ef41a8)
 ![image](https://github.com/user-attachments/assets/36d22e45-1e5b-44b7-8df1-e83028729e1e)
+![image](https://github.com/user-attachments/assets/a6b5849a-fdad-4c18-8901-9cd6ba6bcff3)
 
 
-On peut voir depuis l'interface links et la trace wireshark qu'une connexion a bien été établie avec le serveur, mais que celui-ci renvoie le code d'erreur 404 ce qui signifie que le serveur ne trouve pas la ressource qu'on lui demande
+
+On peut voir depuis l'interface links et la trace wireshark qu'une connexion a bien été établie avec le serveur, mais que celui-ci renvoie le code d'erreur 404 ce qui signifie que le serveur ne trouve pas la ressource qu'on lui demande. Netstat nltpu nous montre aussi que le serveur écoute sur le bon port 80 donc le serveur est bien actif
 
 # Collecte des symptômes
 
